@@ -1,0 +1,33 @@
+services:
+  talentoplus-api:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: talentoplus-api
+    ports:
+      - "5000:8080"
+    environment:
+      - ASPNETCORE_ENVIRONMENT=Production
+      - ConnectionStrings__DefaultConnection=${ConnectionStrings__DefaultConnection:-Server=mysql-739e514-tekazp-72b8.j.aivencloud.com;Port=24308;Database=talentoplus;Uid=avnadmin;Pwd=AVNS_PafylCF01yaOZ6rmnbc;SslMode=Required;}
+      - JwtSettings__SecretKey=${JWT_SECRET_KEY:-TalentoPlus-Super-Secret-Key-For-JWT-Token-Generation-2024}
+      - GeminiSettings__ApiKey=${GEMINI_API_KEY:-YOUR_GEMINI_API_KEY_HERE}
+    restart: unless-stopped
+    healthcheck:
+      test: [ "CMD", "wget", "--no-verbose", "--tries=1", "--spider", "http://localhost:8080/health" ]
+      interval: 30s
+      timeout: 10s
+      retries: 3
+      start_period: 10s
+
+  talentoplus-web:
+    build:
+      context: ./TalentoPlus.Web
+      dockerfile: Dockerfile
+      args:
+        - VITE_API_URL=http://localhost:5000/api
+    container_name: talentoplus-web
+    ports:
+      - "5173:80"
+    depends_on:
+      - talentoplus-api
+    restart: unless-stopped

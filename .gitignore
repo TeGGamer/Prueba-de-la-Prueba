@@ -1,0 +1,102 @@
+# =========================
+# .NET / C# Build artifacts
+# =========================
+bin/
+obj/
+publish/
+out/
+
+# =========================
+# IDE / Editor
+# =========================
+.vs/
+.vscode/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+.idea/
+*.swp
+*.swo
+*~
+
+# NuGet
+*.nupkg
+**/packages/*
+!**/packages/build/
+
+# =========================
+# OS Generated Files
+# =========================
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+desktop.ini
+
+# =========================
+# Logs
+# =========================
+*.log
+logs/
+*.tmp
+*.temp
+
+# =========================
+# Test Results
+# =========================
+TestResults/
+coverage/
+*.coverage
+*.coveragexml
+*.trx
+
+# =========================
+# Sensitive / Environment
+# =========================
+.env
+.env.*
+appsettings.Development.json
+appsettings.Local.json
+secrets.json
+*.pfx
+*.key
+*.pem
+
+# =========================
+# Docker
+# =========================
+.docker/
+
+# =========================
+# Database / Migrations
+# =========================
+*.db
+*.sqlite
+*.mdf
+*.ldf
+
+# =========================
+# Build caches
+# =========================
+project.lock.json
+project.fragment.lock.json
+artifacts/
+
+# =========================
+# JetBrains Rider
+# =========================
+.idea/
+*.sln.iml
+
+# =========================
+# Miscellaneous
+# =========================
+*.bak
+*.cache
+*.dll
+*.exe
+!.gitkeep

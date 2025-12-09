@@ -1,0 +1,5 @@
+Departamento,Documento,Nombres,Apellidos,FechaNacimiento,Direccion,Telefono,Email,Cargo,Salario,FechaIngreso,Estado,NivelEducativo,PerfilProfesional
+IT,12345678,Juan,Pérez,1990-05-15,Calle 123,555-1234,juan.perez@example.com,Desarrollador,3500.00,2023-01-15,Activo,Universitario,Backend Developer
+IT,87654321,María,García,1985-08-22,Avenida 456,555-5678,maria.garcia@example.com,Analista,4200.00,2022-06-10,Activo,Posgrado,Data Analyst
+RRHH,11223344,Carlos,López,1992-03-10,Calle 789,555-9101,carlos.lopez@example.com,Gerente,5500.00,2021-09-01,Activo,Posgrado,HR Manager
+Finanzas,99887766,Ana,Martínez,1988-11-05,Calle 321,555-1122,ana.martinez@example.com,Contador,3800.00,2023-03-20,Activo,Universitario,Accountant
