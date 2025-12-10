@@ -81,6 +81,10 @@ namespace TalentoPlus.Infrastructure.Migrations
                         .IsRequired()
                         .HasColumnType("longtext");
 
+                    b.Property<string>("Password")
+                        .IsRequired()
+                        .HasColumnType("longtext");
+
                     b.Property<string>("PerfilProfesional")
                         .IsRequired()
                         .HasColumnType("longtext");

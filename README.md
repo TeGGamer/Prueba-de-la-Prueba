@@ -65,8 +65,8 @@ export ConnectionStrings__DefaultConnection="Server=...;SslMode=Required;"
 
 ```bash
 # Configurar variables de entorno
-export ConnectionStrings__DefaultConnection="Server=mysql-739e514-tekazp-72b8.j.aivencloud.com;Port=24308;Database=talentoplus;Uid=avnadmin;Pwd=AVNS_PafylCF01yaOZ6rmnbc;SslMode=Required;"
-export GEMINI_API_KEY="tu-api-key"
+export ConnectionStrings__DefaultConnection="aivent"
+export GEMINI_API_KEY="Clave de API de Gemini"
 
 # Construir y ejecutar
 docker-compose up --build
